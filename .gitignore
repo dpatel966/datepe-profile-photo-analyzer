@@ -1,0 +1,12 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+docs
+final-submission
+submission
+tmp
+.env
+server/.env
+npm-debug.log*
+*.log
