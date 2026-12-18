@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://datepe-profile-photo-analyzer-ytg3.vercel.app/api/:path*"
+    }
+  ]
+}
